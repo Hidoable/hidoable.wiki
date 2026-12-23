@@ -117,6 +117,14 @@ After every batch:
 - [ ] Links go to the right place
 - [ ] Forms work
 
+The [check script](https://github.com/Hidoable/hidoable/blob/main/scripts/squarespace-check.mjs) covers most of this list. Run it from the `hidoable` repo, with the site's address:
+
+```bash
+node scripts/squarespace-check.mjs https://example.squarespace.com
+```
+
+It's read-only and lists anything that failed. It can't tell whether a link goes to the right page, whether a form works or whether the page looks right, so check those by hand.
+
 ---
 
 ## Ending a session
